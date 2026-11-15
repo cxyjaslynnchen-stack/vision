@@ -6,7 +6,6 @@ import numpy as np
 board_size = (9, 6)
 criteria = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_MAX_ITER, 30, 0.001)
 
-# 棋盘上的三维坐标：Z=0，相邻角点间距为 1 个棋盘单位。
 object_template = np.zeros((9 * 6, 3), dtype=np.float32)
 object_template[:, :2] = np.mgrid[0:9, 0:6].T.reshape(-1, 2)
 
@@ -32,7 +31,6 @@ for file in sorted(Path("data/calibration").glob("left*.jpg")):
 
 print("成功检测数量：", len(image_points))
 
-# 图像尺寸按（宽，高）传入。
 image_size = (gray.shape[1], gray.shape[0])
 rms, camera_matrix, dist_coeffs, rvecs, tvecs = cv2.calibrateCamera(
     object_points, image_points, image_size, None, None
@@ -51,7 +49,6 @@ np.savez(
     rms=rms,
 )
 
-# 用 left12 展示去畸变效果，左边是原图，右边是处理后的图。
 img = cv2.imread("data/calibration/left12.jpg")
 undistorted = cv2.undistort(img, camera_matrix, dist_coeffs)
 cv2.imwrite("results/undistorted_left12.png", undistorted)

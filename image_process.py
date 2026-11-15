@@ -76,3 +76,70 @@ else:
 
     saved = cv2.imwrite("results/channels_comparison.png", comparison)
     print("六图对比保存成功：", saved)
+
+    noisy = gray.copy()
+
+    rng = np.random.default_rng(42)
+    noise_ratio = 0.05
+    noise_count = int(noisy.size * noise_ratio)
+
+    positions = rng.choice(
+        noisy.size, size=noise_count, replace=False
+    )
+
+    half = noise_count // 2
+    noisy.flat[positions[:half]] = 0
+    noisy.flat[positions[half:]] = 255
+
+    saved = cv2.imwrite("results/noisy.png", noisy)
+    print("选中的噪声像素数：", noise_count)
+    print("含噪图保存成功：", saved)
+
+
+    median3 = cv2.medianBlur(noisy, 3)
+    median9 = cv2.medianBlur(noisy, 9)
+
+    saved3 = cv2.imwrite("results/median_3.png", median3)
+    saved9 = cv2.imwrite("results/median_9.png", median9)
+
+    print("3×3 滤波图保存成功：", saved3)
+    print("9×9 滤波图保存成功：", saved9)
+
+
+
+    filter_row1 = np.hstack((gray, noisy))
+    filter_row2 = np.hstack((median3, median9))
+
+    filter_comparison = np.vstack((filter_row1, filter_row2))
+
+    saved = cv2.imwrite(
+        "results/filter_comparison.png", filter_comparison
+    )
+    print("滤波对比图保存成功：", saved)
+
+
+    u1, u2 = 360, 520
+    v1, v2 = 20, 180
+
+    zoom_row1 = np.hstack((
+        gray[v1:v2, u1:u2],
+        noisy[v1:v2, u1:u2]
+    ))
+
+    zoom_row2 = np.hstack((
+        median3[v1:v2, u1:u2],
+        median9[v1:v2, u1:u2]
+    ))
+
+    zoom_comparison = np.vstack((zoom_row1, zoom_row2))
+
+    zoom_comparison = cv2.resize(
+        zoom_comparison,
+        None,
+        fx=3,
+        fy=3,
+        interpolation=cv2.INTER_NEAREST
+    )
+
+    saved = cv2.imwrite("results/filter_zoom.png", zoom_comparison)
+    print("局部放大对比保存成功：", saved)

@@ -1,0 +1,103 @@
+{
+  "source": "https://github.com/opencv/opencv/tree/4.x/samples/data",
+  "branch": "4.x",
+  "files": [
+    {
+      "name": "left01.jpg",
+      "size": 27908,
+      "sha": "6ade32006e4af484d433fbde43948fa550ed7768",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left01.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left01.jpg"
+    },
+    {
+      "name": "left02.jpg",
+      "size": 28611,
+      "sha": "457820e90aa2ff189ffb62fd7fdcc81d66c7885e",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left02.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left02.jpg"
+    },
+    {
+      "name": "left03.jpg",
+      "size": 29553,
+      "sha": "7f3990f4efb8821eda383b47854d5678ea9c037e",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left03.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left03.jpg"
+    },
+    {
+      "name": "left04.jpg",
+      "size": 25150,
+      "sha": "3144a18f5fca6aa6ac98c66ff1a0dd5e99908495",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left04.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left04.jpg"
+    },
+    {
+      "name": "left05.jpg",
+      "size": 28743,
+      "sha": "7b5713180ac84e107aa5760bd406232b7663224a",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left05.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left05.jpg"
+    },
+    {
+      "name": "left06.jpg",
+      "size": 28530,
+      "sha": "1c6a217cfd37aa6c921e86bc57b9f51446bbafc1",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left06.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left06.jpg"
+    },
+    {
+      "name": "left07.jpg",
+      "size": 29864,
+      "sha": "46acbb9eb6479377dafd15bc80a788f359679d33",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left07.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left07.jpg"
+    },
+    {
+      "name": "left08.jpg",
+      "size": 28689,
+      "sha": "0fe76460367be24df0c2d4c76db72642343263f1",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left08.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left08.jpg"
+    },
+    {
+      "name": "left09.jpg",
+      "size": 27244,
+      "sha": "5d17e957233e0d05a30385578728e90d2718ce0b",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left09.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left09.jpg"
+    },
+    {
+      "name": "left11.jpg",
+      "size": 27749,
+      "sha": "7ca2a147679037f34a0d8fa8110eb011b465b275",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left11.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left11.jpg"
+    },
+    {
+      "name": "left12.jpg",
+      "size": 25603,
+      "sha": "897955d77016654db3635a9ca5c2d6a9492042f2",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left12.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left12.jpg"
+    },
+    {
+      "name": "left13.jpg",
+      "size": 28129,
+      "sha": "e2f060f2f5255f10261c6abfa405dcc325450585",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left13.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left13.jpg"
+    },
+    {
+      "name": "left14.jpg",
+      "size": 27875,
+      "sha": "1dec7c6828e97553e4a697fb1a7f5bdce943057d",
+      "download_url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/left14.jpg",
+      "html_url": "https://github.com/opencv/opencv/blob/4.x/samples/data/left14.jpg"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "left.jpg",
+      "reason": "Unrelated book scene, not a chessboard calibration image."
+    }
+  ]
+}

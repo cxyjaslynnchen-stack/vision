@@ -2,6 +2,8 @@
 
 用 YOLO11n 检测视频中的猫和米老鼠玩偶。三段录屏用于建库，按整段视频划分训练、验证和测试集。另一段视频用于展示模型对连续画面的检测效果。
 
+[Bash 命令中文注释练习](bash/train.sh)
+
 ## 1. 视频采集与抽帧
 
 建库素材由本人录屏采集，画面包含猫走近镜头、玩偶移动、手部遮挡和玩偶出画等情形。三段视频均为 720 × 1280。抽帧从第 0 帧开始，每隔 `round(fps)` 帧保存一张，约每秒一张。文件名保留视频编号及原始帧号，例如 `video02_000058.jpg`。
@@ -30,7 +32,7 @@
 
 ## 3. 环境、参数与复现
 
-实验使用 Windows、Python 3.11.15、Ultralytics 8.3.180、PyTorch 2.8.0+cu128、OpenCV 4.12.0 和 NVIDIA GeForce RTX 5060 Laptop GPU。以下命令均在本仓库根目录运行。使用已配置的环境可以直接运行脚本。新环境可按以下命令安装依赖，视频导出另外需要支持 H.264 编码的 FFmpeg。
+实验使用 Windows、Python 3.11.15、Ultralytics 8.3.180、PyTorch 2.8.0+cu128、OpenCV 4.12.0 和 NVIDIA GeForce RTX 5060 Laptop GPU。以下命令均在含有 `scripts`、`dataset` 的 `vision-yolo` 目录运行。从课程仓库首页开始时，先执行 `cd vision-yolo`。使用已配置的环境可以直接运行脚本。新环境可按以下命令安装依赖，视频导出另外需要支持 H.264 编码的 FFmpeg。
 
 ```powershell
 python -m pip install -r requirements.txt

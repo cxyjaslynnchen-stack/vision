@@ -1,0 +1,79 @@
+{
+  "frames": 331,
+  "source_fps": 24.0,
+  "imgsz": 768,
+  "conf": 0.55,
+  "decode_predict_draw_encode_fps": 53.35312374239516,
+  "pipeline_ms_mean": 18.74304501510163,
+  "pipeline_ms_p95": 22.552850000238323,
+  "preprocess_forward_postprocess_ms_mean": 11.20288519635068,
+  "frames_with_prediction_by_digit": {
+    "0": 49,
+    "1": 38,
+    "2": 47,
+    "3": 54,
+    "4": 61,
+    "5": 55,
+    "6": 61,
+    "7": 54,
+    "8": 39,
+    "9": 65
+  },
+  "fully_visible_reference": {
+    "expected_digit_frames": 487,
+    "correct_digit_frames": 487,
+    "recall": 1.0,
+    "by_digit": {
+      "0": {
+        "expected": 46,
+        "correct": 46,
+        "longest_miss_run": 0
+      },
+      "1": {
+        "expected": 36,
+        "correct": 36,
+        "longest_miss_run": 0
+      },
+      "2": {
+        "expected": 41,
+        "correct": 41,
+        "longest_miss_run": 0
+      },
+      "3": {
+        "expected": 53,
+        "correct": 53,
+        "longest_miss_run": 0
+      },
+      "4": {
+        "expected": 56,
+        "correct": 56,
+        "longest_miss_run": 0
+      },
+      "5": {
+        "expected": 53,
+        "correct": 53,
+        "longest_miss_run": 0
+      },
+      "6": {
+        "expected": 58,
+        "correct": 58,
+        "longest_miss_run": 0
+      },
+      "7": {
+        "expected": 50,
+        "correct": 50,
+        "longest_miss_run": 0
+      },
+      "8": {
+        "expected": 34,
+        "correct": 34,
+        "longest_miss_run": 0
+      },
+      "9": {
+        "expected": 60,
+        "correct": 60,
+        "longest_miss_run": 0
+      }
+    }
+  }
+}

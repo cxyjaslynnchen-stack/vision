@@ -1,0 +1,6 @@
+{
+  "imgsz": 768,
+  "conf": 0.55,
+  "nms_iou": 0.6,
+  "matching_iou": 0.5
+}

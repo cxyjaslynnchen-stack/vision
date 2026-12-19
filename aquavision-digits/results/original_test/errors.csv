@@ -1,0 +1,8 @@
+﻿image,error,expected,predicted,confidence
+r13_005.jpg,wrong_class,6,8,0.7083339691162109
+r13_005.jpg,wrong_class,5,9,0.8491523861885071
+r14_007.jpg,wrong_class,5,3,0.76405930519104
+r14_007.jpg,false_positive,,5,0.7199538946151733
+r14_011.jpg,wrong_class,9,5,0.6180368661880493
+r14_027.jpg,miss,1,,
+r15_026.jpg,miss,2,,

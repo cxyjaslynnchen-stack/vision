@@ -1,0 +1,17 @@
+/.cache/
+/.venv/
+/runs/
+/evaluation/
+/reproduction/
+/video_inference/
+/data/images/
+/data/labels/
+__pycache__/
+*.py[cod]
+*.cache
+*.npy
+*.log
+.env
+.env.*
+*.pem
+*.key

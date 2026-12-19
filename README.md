@@ -1,5 +1,7 @@
 # vision
 
+[视觉综合考核：AquaVision 水下数字检测](aquavision-digits/README.md)
+
 [第三次作业：猫与米老鼠玩偶的 YOLO11n 目标检测](vision-yolo/README.md)
 
 使用电脑摄像头拍照，通过 NumPy 和 OpenCV 完成像素操作、通道处理、椒盐噪声与中值滤波，并使用官方棋盘图片完成相机标定。

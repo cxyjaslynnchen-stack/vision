@@ -1,6 +1,6 @@
 # AquaVision 水下数字检测
 
-使用 YOLO11n 检测水下数字 0～9。验收用权重为 [models/best.pt](models/best.pt)。下视相机从黄绳起点走到终点，完整推理视频保留全部 331 帧，画面显示检测框、数字和置信度。[播放完整视频](videos/demo.webm?raw=true) · [原始输入录像](videos/input.mp4) · [各类样例时间点](results/demo_coverage.json)
+使用 YOLO11n 检测水下数字 0～9。验收用权重为 [models/best.pt](models/best.pt)。下视相机从黄绳起点走到终点，完整推理视频保留全部 331 帧，画面显示检测框、数字和置信度。[播放完整视频](https://github.com/cxyjaslynnchen-stack/vision/releases/download/aquavision-v1/demo.mp4) · [原始输入录像](https://github.com/cxyjaslynnchen-stack/vision/releases/download/aquavision-v1/input.mp4) · [各类样例时间点](results/demo_coverage.json)
 
 ![数字 5、6、9 同框](results/demo_frame.jpg)
 
@@ -8,7 +8,7 @@
 
 素材来自任务书指定的 [AquaVision 模拟采集站](https://green-leaf-55cb.ovo-wxy07.workers.dev/)。采集覆盖不同水质、位置、距离和视角；数字 6、9 的标注框包含下划线。按采集轮次和牌序划分，最终训练集为 660 张，验证集 70 张，原测试集 71 张，额外难例集 96 张。示范录像使用独立牌序与路线。 [逐类样本统计](results/class_counts.csv) · [标注样例](results/annotation_examples.jpg) · [基础素材记录](results/base_sources.csv) · [补充难例记录](results/difficult_sources.jsonl)
 
-配套数据包名为 [AquaVision_Dataset.zip](https://github.com/cxyjaslynnchen-stack/vision/releases/download/aquavision-v1/AquaVision_Dataset.zip)。解压到本作业目录（`aquavision-digits/`），形成 `data/images/`、`data/labels/`。
+配套数据包名为 `AquaVision_Dataset.zip` 和两段录像放在 [课程 Release](https://github.com/cxyjaslynnchen-stack/vision/releases/tag/aquavision-v1)。进入 `aquavision-digits/`，运行 `python scripts/download_dataset.py`，自动下载、校验和解压分卷，并将录像保存到 `videos/`。
 
 ## 环境
 
